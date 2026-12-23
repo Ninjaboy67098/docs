@@ -56,8 +56,7 @@
               "app-configuration/calendar-settings",
               "app-configuration/coupons-and-discounts",
               "app-configuration/contracts-and-waivers",
-              "app-configuration/team-management",
-              "app-configuration/quickbooks"
+              "app-configuration/team-management"
             ],
             "tag": ""
           },
@@ -85,8 +84,7 @@
               "jobs-and-scheduling/google-calendar-sync",
               "jobs-and-scheduling/apple-calendar-sync",
               "jobs-and-scheduling/rescheduling-and-cancellations",
-              "jobs-and-scheduling/recurring-jobs",
-              "jobs-and-scheduling/route-optimization"
+              "jobs-and-scheduling/recurring-jobs"
             ]
           },
           {
@@ -115,7 +113,6 @@
             "icon": "chart-mixed",
             "pages": [
               "reports-and-insights/revenue-tracking",
-              "reports-and-insights/quote-conversion-rates",
               "reports-and-insights/upcoming-jobs-overview"
             ]
           }
@@ -173,12 +170,7 @@
         "label": "Support",
         "href": "mailto:info@estizee.app"
       }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Open Estizee",
-      "href": "https://estizee.app"
-    }
+    ]
   },
   "contextual": {
     "options": [
