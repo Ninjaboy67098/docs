@@ -4,23 +4,49 @@ description: "What's new in Estizee."
 mode: "custom"
 ---
 
-<div className="mx-auto max-w-4xl px-6 py-16">
+<div className="mx-auto max-w-6xl px-6 py-16">
   <h1 className="text-3xl font-semibold text-gray-900 dark:text-white">Changelog</h1>
 
-  <div className="mt-12 flex flex-col md:flex-row">
-    <div className="flex shrink-0 items-start gap-3 pb-4" style={{ width: "190px" }}>
-      <span className="shrink-0 rounded-full bg-gray-900 dark:bg-white" style={{ width: "9px", height: "9px", marginTop: "9px" }} />
-      <span className="text-sm text-gray-900 dark:text-white" style={{ lineHeight: "28px" }}>Version 1.0</span>
+  <div className="mt-12 flex flex-col gap-12 lg:flex-row">
+    <div className="flex min-w-0 flex-1 flex-col md:flex-row">
+      <div className="flex shrink-0 items-start gap-3 pb-4" style={{ width: "150px" }}>
+        <span className="shrink-0 rounded-full bg-gray-900 dark:bg-white" style={{ width: "9px", height: "9px", marginTop: "9px" }} />
+        <span className="text-sm text-gray-900 dark:text-white" style={{ lineHeight: "28px" }}>Version 1.0</span>
+      </div>
+
+      <div className="min-w-0 flex-1">
+        <h2 className="text-xl font-semibold text-gray-900 dark:text-white" style={{ margin: 0, lineHeight: "28px" }}>Estizee for iPhone</h2>
+        <p className="text-gray-600 dark:text-gray-400" style={{ margin: "6px 0 0" }}>Price jobs, book them, send invoices and get paid, all from your phone.</p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <span className="rounded-md border border-gray-300 px-2 py-0.5 text-xs text-gray-900 dark:border-gray-600 dark:text-white">Pending Apple review</span>
+          <span className="rounded-md border border-gray-200 px-2 py-0.5 text-xs text-gray-600 dark:border-gray-800 dark:text-gray-400">iPhone</span>
+        </div>
+        <img noZoom className="mt-5 w-full" style={{ borderRadius: "28px", marginBottom: 0 }} src="/images/app/changelog-1-0.png" alt="Pricing a job on the Estizee Home screen" />
+      </div>
     </div>
 
-    <div className="min-w-0 flex-1">
-      <h2 className="text-xl font-semibold text-gray-900 dark:text-white" style={{ margin: 0, lineHeight: "28px" }}>Estizee for iPhone</h2>
-      <p className="text-gray-600 dark:text-gray-400" style={{ margin: "6px 0 0" }}>Price jobs, book them, send invoices and get paid, all from your phone.</p>
-      <div className="mt-4 flex flex-wrap gap-2">
-        <span className="rounded-md border border-gray-300 px-2 py-0.5 text-xs text-gray-900 dark:border-gray-600 dark:text-white">Pending Apple review</span>
-        <span className="rounded-md border border-gray-200 px-2 py-0.5 text-xs text-gray-600 dark:border-gray-800 dark:text-gray-400">iPhone</span>
+    <div className="shrink-0" style={{ flexBasis: "250px" }}>
+      <h2 className="text-base font-semibold text-gray-900 dark:text-white" style={{ margin: 0, lineHeight: "28px" }}>Major releases coming soon</h2>
+
+      <div className="mt-4 flex items-center gap-4 border-t border-gray-200 py-4 dark:border-gray-800">
+        <span className="flex shrink-0 items-center justify-center" style={{ width: "44px", height: "44px", borderRadius: "12px", background: "#CEDADA" }}>
+          <Icon icon="globe" size={20} color="#003249" />
+        </span>
+        <div>
+          <div className="font-medium text-gray-900 dark:text-white">Estizee on the web</div>
+          <div className="text-sm text-gray-600 dark:text-gray-400">Version 1.0</div>
+        </div>
       </div>
-      <img noZoom className="mt-5 w-full" style={{ borderRadius: "28px", marginBottom: 0 }} src="/images/app/changelog-1-0.png" alt="Pricing a job on the Estizee Home screen" />
+
+      <div className="flex items-center gap-4 border-t border-gray-200 py-4 dark:border-gray-800">
+        <span className="flex shrink-0 items-center justify-center" style={{ width: "44px", height: "44px", borderRadius: "12px", background: "#CEDADA" }}>
+          <Icon icon="android" iconType="brands" size={22} color="#003249" />
+        </span>
+        <div>
+          <div className="font-medium text-gray-900 dark:text-white">Estizee for Android</div>
+          <div className="text-sm text-gray-600 dark:text-gray-400">Version 1.0</div>
+        </div>
+      </div>
     </div>
   </div>
 </div>
