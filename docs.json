@@ -157,7 +157,7 @@
         "icon": "clock-rotate-left",
         "groups": [
           {
-            "group": "Changelog",
+            "group": "Product updates",
             "icon": "clock-rotate-left",
             "pages": [
               "changelog"
