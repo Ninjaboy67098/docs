@@ -1,55 +1,37 @@
 ---
-title: "Base Rates & Goals"
-description: "The Base Rates & Goals section defines the financial foundation of your Estizee account."
+title: "Pricing Defaults"
+description: "Settings that apply to all your quotes: smallest quote, driving fee and hourly pricing."
 ---
 
-These settings determine how pricing is calculated when automated rules are applied and how performance targets are tracked internally.
+Go to **Settings**, then **Pricing defaults**. On a computer it's **General Settings**.
 
-This configuration directly impacts **new quotes only** and does not modify existing quotes, jobs, or invoices.
+## Smallest quote
 
-## **Base Hourly Rate**
+The least you'd go out for. You can set one number for residential and one for commercial.
 
-The base hourly rate is the default labor value used by Estizee when:
+**Example:** your smallest quote is $300. A quote works out to $289, so the customer sees $300.
 
-- An admin overrides automated pricing
-- A manual or custom quote is created
-- A fallback pricing method is required
+## Charge for driving
 
-This rate acts as a safety net to ensure pricing remains consistent even when advanced pricing logic is bypassed.
+Set a cost per mile. Estizee measures from your business address to the property and adds it to the quote.
 
-### **Best practices:**
+**Example:** 21 miles at $0.50 a mile adds $10.50.
 
-- Set this rate to your true minimum profitable hourly rate
-- Review it periodically as labor costs change
+You need a business address saved for this to work. Leave it at $0 if you don't charge for driving.
 
-## **Revenue Goals**
+## Charge by the hour
 
-Revenue goals allow you to define performance targets for your business. These values are used for internal calculations, analytics, and future reporting features.
+Under **More settings**. Turn on **Show Hourly Rate Option** and enter your rate. You'll then be able to switch a quote to **Use Hourly Rate**.
 
-You can define:
+## What you want to make an hour
 
-- **Daily revenue goal**
-- **Weekly revenue goal**
-- **Monthly revenue goal**
+Under **More settings**. Estizee uses this to guess how long a job takes. It doesn't change your prices.
 
-Goals do not affect pricing directly but provide visibility into how your actual performance compares to your targets.
+**Example:** a $400 quote at $80 an hour is about 5 hours.
 
-## **How These Settings Are Used**
+## Other settings here
 
-Base Rates & Goals are referenced by Estizee in the following situations:
-
-- Admin-created or adjusted quotes
-- Manual pricing scenarios
-- Performance tracking and reporting
-
-They are not customer-facing and are used strictly at the business level.
-
-## **Recommended Setup**
-
-To ensure accurate pricing and meaningful performance data:
-
-1. Set your base hourly rate before creating any quotes
-2. Define realistic revenue goals based on historical data
-3. Revisit these settings quarterly or after major pricing changes
-
-Once configured, Estizee will use these values automatically wherever applicable.
+- **Coupons & discounts**: see [Coupons and discounts](/app-configuration/coupons-and-discounts)
+- **Contracts**: see [Contracts and waivers](/app-configuration/contracts-and-waivers)
+- **Weather**: pick the temperature unit and what the weather card shows
+- **Language**: change the app's language. This is still in beta, so some words may stay in English.

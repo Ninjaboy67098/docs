@@ -40,11 +40,12 @@
               "getting-started/introduction",
               "getting-started/system-overview",
               "getting-started/business-setup",
-              "getting-started/create-your-first-quote"
+              "getting-started/create-your-first-quote",
+              "getting-started/plans-and-billing"
             ]
           },
           {
-            "group": "App Configuration",
+            "group": "Settings",
             "icon": "wrench",
             "pages": [
               "app-configuration/business-settings-overview",
@@ -53,12 +54,15 @@
               "app-configuration/commercial-pricing-rules",
               "app-configuration/notifications-and-messaging",
               "app-configuration/calendar-settings",
-              "app-configuration/coupons-and-discounts"
+              "app-configuration/coupons-and-discounts",
+              "app-configuration/contracts-and-waivers",
+              "app-configuration/team-management",
+              "app-configuration/quickbooks"
             ],
             "tag": ""
           },
           {
-            "group": "Quoting & Pricing Logic",
+            "group": "Quotes & Pricing",
             "icon": "calculator",
             "pages": [
               "quoting-and-pricing/turbo-quote-vs-advanced-quote",
@@ -75,11 +79,14 @@
             "pages": [
               "jobs-and-scheduling/calendar-overview",
               "jobs-and-scheduling/creating-and-editing-jobs",
+              "jobs-and-scheduling/doing-the-job",
               "jobs-and-scheduling/assigning-team-members",
               "jobs-and-scheduling/job-status-flow",
               "jobs-and-scheduling/google-calendar-sync",
               "jobs-and-scheduling/apple-calendar-sync",
-              "jobs-and-scheduling/rescheduling-and-cancellations"
+              "jobs-and-scheduling/rescheduling-and-cancellations",
+              "jobs-and-scheduling/recurring-jobs",
+              "jobs-and-scheduling/route-optimization"
             ]
           },
           {
@@ -94,12 +101,21 @@
             ]
           },
           {
-            "group": "Reports & Business Insights",
+            "group": "Customers",
+            "icon": "users",
+            "pages": [
+              "customers/managing-customers",
+              "customers/customer-portal",
+              "customers/messaging",
+              "customers/texting-setup"
+            ]
+          },
+          {
+            "group": "Reports",
             "icon": "chart-mixed",
             "pages": [
               "reports-and-insights/revenue-tracking",
               "reports-and-insights/quote-conversion-rates",
-              "reports-and-insights/goal-performance",
               "reports-and-insights/upcoming-jobs-overview"
             ]
           }
@@ -132,8 +148,6 @@
               "help-and-troubleshooting/calendar-conflicts",
               "help-and-troubleshooting/contact-support",
               "help-and-troubleshooting/incorrect-property-data"
-
-              
             ]
           }
         ]
@@ -144,13 +158,13 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:info@estizee.app"
+        "href": "mailto:support@estizee.app"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
+      "label": "Open Estizee",
+      "href": "https://estizee.app"
     }
   },
   "contextual": {
@@ -181,5 +195,11 @@
   "fonts": {
     "family": "Poppins",
     "weight": 500
-  }
+  },
+  "redirects": [
+    {
+      "source": "/reports-and-insights/goal-performance",
+      "destination": "/reports-and-insights/revenue-tracking"
+    }
+  ]
 }
